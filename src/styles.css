@@ -1,1 +1,9 @@
 /* You can add global styles to this file, and also import other style files */
+/* src/styles.css */
+
+/* Correct aliases for jsondiffpatch v0.7.3 */
+/*@import "jsondiffpatch/formatters-styles/html.css";*/
+/*@import "jsondiffpatch/formatters-styles/annotated.css";*/
+
+@import 'jsondiffpatch/formatters/styles/html.css';
+@import 'jsondiffpatch/formatters/styles/annotated.css';

@@ -1,0 +1,20 @@
+/* Import the default html formatter styles */
+
+.container {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.diff-wrapper {
+  border: 1px solid #ddd;
+  padding: 15px;
+  background: #fdfdfd;
+  border-radius: 4px;
+  overflow-x: auto;
+}
+
+/* Customizing the visual look */
+.jsondiffpatch-delta {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+}
